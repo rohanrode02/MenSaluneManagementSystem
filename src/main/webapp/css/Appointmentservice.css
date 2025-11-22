@@ -1,0 +1,123 @@
+* {
+    font-family: "Work Sans", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* Navbar */
+.navbar {
+    padding: 15px 0;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo {
+    max-width: 250px;
+    height: auto;
+}
+
+.navbar li a {
+    padding: 10px 15px;
+    font-size: 16px;
+    color: #18150d;
+    font-weight: 400;
+    transition: all 0.3s ease-in-out;
+}
+
+.navbar li a:hover {
+    color: #aa9144 !important;
+    font-weight: 500;
+}
+.hero {
+    background-image: url(../images/serviceList/page-header.jpg);
+    background-size: cover;
+    height: 300px;
+    background-position: center;
+    margin-top: 86px;
+    display: flex;
+    align-items: center;
+    position: relative;
+
+}
+
+.hero_section {
+    margin-left: 100px;
+}
+
+.hero_section h1 {
+    color: #fff;
+    font-size: 40px;
+    font-weight: 500;
+    letter-spacing: -1px;
+}
+.appointmentSection h1{
+
+}
+.appointmentSection p{
+    font-size: 16px;
+    background-color: #fff;
+    color: #5d5c59;
+    font-family: 'Roboto', sans-serif;
+    line-height: 28px;
+    font-weight: 300;
+}
+.appointmentSection form label{
+    color: #474747;
+    font-weight: 700;
+    font-size: 12px;
+}
+.appointmentSection form .inputform-control {
+    width: 100%;
+    height: 50px;
+    padding: 6px 12px;
+    font-size: 16px;
+    line-height: 1.42857143;
+    color: #333;
+    background-color: #fff;
+    border: 1px solid #dcd9d3;
+    background-image: none;
+    border-radius: 10px;
+    -webkit-box-shadow: inset 0 0px 0px rgba(255, 255, 255, .075);
+    box-shadow: inset 3px 3px 3px rgba(255, 255, 255, .075);
+    margin-bottom: 15px;
+}
+
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .logo {
+        max-width: 180px;
+    }
+     .hero {
+        margin-top: 71px;
+    }
+
+   
+    
+}
+@media (max-width: 480px) {
+    .logo {
+        max-width: 150px;
+    }
+     .hero {
+        margin-top: 71px;
+    }
+    .hero_section{
+        margin-left: 40px;
+    }
+    .hero_section h1 {
+        font-size: 34px;
+        font-weight: 500;
+
+    }
+    .hero_section ol li{
+        font-size: 13px;
+    }
+    .appointmentSection p{
+    font-size: 15px;
+
+}
+    
+
+}

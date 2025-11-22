@@ -1,0 +1,164 @@
+/* Scoped for service-page */
+.service-page * {
+    font-family: "Work Sans", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Navbar */
+.service-page .navbar {
+    padding: 15px 0;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.service-page .logo {
+    max-width: 250px;
+    height: auto;
+}
+
+.service-page .navbar li a {
+    padding: 10px 15px;
+    font-size: 16px;
+    color: #18150d;
+    font-weight: 400;
+    transition: all 0.3s ease-in-out;
+}
+
+.service-page .navbar li a:hover {
+    color: #aa9144 !important;
+    font-weight: 500;
+}
+
+/* Hero Section */
+.service-page .hero {
+    background-image: url(../images/serviceList/page-header.jpg);
+    background-size: cover;
+    height: 300px;
+    background-position: center;
+    margin-top: 86px;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.service-page .hero_section {
+    margin-left: 100px;
+}
+
+.service-page .hero_section h1 {
+    color: #fff;
+    font-size: 40px;
+    font-weight: 500;
+    letter-spacing: -1px;
+}
+
+/* Appointment Section */
+.service-page .appointmentSection {
+    background-color: #aa9144;
+    padding: 30px 0px 20px 0px;
+}
+
+.service-page .appointmentSection .btn {
+    color: #aa9144;
+    background-color: #fff;
+    border: 1px solid #fff;
+    padding: 20px 30px;
+    font-weight: 600;
+    margin-top: 13px;
+}
+
+.service-page .appointmentSection h1 {
+    font-size: 36px;
+    color: #fff;
+    line-height: 58px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    letter-spacing: -1px;
+}
+
+.service-page .appointmentSection p {
+    font-size: 18px;
+    color: #fff;
+}
+
+.service-page .appointmentSection .btn:hover {
+    background-color: transparent;
+    color: #fff;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .service-page .logo { max-width: 180px; }
+    .service-page .hero { margin-top: 71px; }
+    .service-page .appointmentSection h1 { font-size: 24px; }
+    .service-page .appointmentSection p { font-size: 14px; }
+}
+
+@media (max-width: 480px) {
+    .service-page .logo { max-width: 150px; }
+    .service-page .hero { margin-top: 71px; }
+    .service-page .hero_section { margin-left: 40px; }
+    .service-page .hero_section h1 { font-size: 34px; }
+    .service-page .appointmentSection h1 { font-size: 18px; margin-bottom: 0; }
+    .service-page .appointmentSection p { font-size: 12px; }
+    .service-page .appointmentSection .btn { margin-left: 29px; }
+}
+
+
+/* Universal Reset for footer only */
+.site-footer * {
+    box-sizing: border-box;
+    font-family: "Work Sans", sans-serif;
+}
+
+/* Footer styling */
+.site-footer {
+    background-color: #1e1c18;
+    padding: 40px;
+}
+
+.site-footer .row {
+    margin-right: 0 !important;
+    padding: 40px;
+    border-radius: 10px;
+}
+
+.site-footer h4 {
+    color: #fff;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+.site-footer ul li {
+    color: #747474;
+    list-style: none;
+    margin-bottom: 6px;
+}
+
+.site-footer ul li span {
+    color: #747474;
+}
+
+.site-footer ul li i {
+    margin-right: 8px;
+    font-size: 17px;
+}
+
+.site-footer p {
+    color: #747474;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .site-footer {
+        padding: 20px 15px 60px 15px;
+    }
+    .site-footer .row { padding: 10px 0; }
+}
+
+@media (max-width: 480px) {
+    .site-footer { padding: 15px; }
+    .site-footer .row { padding: 10px 0; }
+}

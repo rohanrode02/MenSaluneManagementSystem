@@ -1,0 +1,114 @@
+/* Universal */
+* {
+    font-family: "Work Sans", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Hero section */
+.hero {
+    background-image: url(../images/index/hero-img.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+    margin-top: 86px;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.hero_section {
+    margin-left: 100px;
+}
+
+.hero_section h1 {
+    font-size: 50px;
+    color: #fff;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.hero_section p {
+    color: #fff;
+    margin-bottom: 30px;
+}
+
+.hero_section .btn {
+    font-size: 14px;
+    color: #fff;
+    background-color: #624429;
+    border: 1px solid #624429;
+    font-weight: 600;
+    padding: 14px 30px;
+    letter-spacing: 1px;
+    transition: all 0.3s ease-in-out;
+   box-shadow: rgba(0, 0, 0, 0.12) 0px 1px 3px, rgba(0, 0, 0, 0.24) 0px 1px 2px;
+  
+}
+
+.hero_section .btn:hover {
+    background-color: transparent;
+    border: 1px solid #3E362E;
+}
+/*about us*/
+.aboutUs{
+    padding: 60px 0px 60px 0px;
+}
+.aboutPara{
+    background-color: #ffffff;
+    padding: 50px;
+    text-align: justify;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+   
+    .hero {
+        margin-top: 71px;
+    }
+    .hero_section {
+        margin-left: 20px;
+    }
+    .hero_section h1 {
+        font-size: 32px;
+    }
+     /*about us*/
+     .aboutUs .aboutPara{
+        margin: 0px;
+     }
+      
+}
+
+@media (max-width: 480px) {
+    
+    .hero {
+        height: 400px;
+        padding: 50px 20px;
+        margin-top: 71px;
+    }
+    .hero_section {
+        margin-left: 0;
+    }
+    .hero_section h1 {
+      font-size: 24px;
+    }
+    .hero_section p {
+        font-size: 14px;
+        margin-bottom: 0px;
+    }
+    .hero_section .btn {
+        width: 100%;
+        margin-top: 9px;
+    
+    }
+     /*about us*/
+    .aboutUs{
+        padding: 10px;
+    }
+    .aboutUs .aboutPara{
+        padding: 19px;
+        margin-top: 9px;
+    }
+   
+}

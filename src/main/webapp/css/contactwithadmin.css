@@ -1,0 +1,158 @@
+/* Navbar */
+
+.contactMatin .hero {
+    background-image: url(../images/serviceList/page-header.jpg);
+    background-size: cover;
+    height: 300px;
+    background-position: center;
+    margin-top: 86px;
+    display: flex;
+    align-items: center;
+    position: relative;
+
+}
+
+.contactMatin .hero_section {
+    margin-left: 100px;
+}
+
+.contactMatin .hero_section h1 {
+    color: #fff;
+    font-size: 40px;
+    font-weight: 500;
+    letter-spacing: -1px;
+}
+
+/*appointmentSection*/
+.contactMatin .appointmentSection{
+    background-color: #aa9144;
+    padding: 30px 0px 20px 0px;
+}
+.contactMatin .appointmentSection .btn{
+    color: #aa9144;
+    background-color: #fff;
+    border: 1px solid #fff;
+    padding: 20px 30px;
+    font-weight: 600;
+    margin-top: 13px;
+}
+.contactMatin .appointmentSection h1{
+    font-size: 36px;
+    color: #fff;
+    line-height: 58px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    letter-spacing: -1px;
+
+}
+.contactMatin .appointmentSection p{
+    font-size: 18px;
+    color: #fff;
+}
+.contactMatin .appointmentSection .btn:hover{
+    background-color: transparent;
+    color: #fff;
+}
+/*contact section*/
+.contactMatin .contact-section .contact h5{
+    margin-bottom: 22px;
+}
+.contactMatin .contact-section .contact h6{
+    margin-bottom: 0px;
+    font-weight: 600;
+    color: #777;
+}
+.contactMatin .contact-section .contact p{
+    color: #777;
+    margin-bottom: 24px;
+}
+.contactMatin .contact-section .contact i {
+    font-size: 23px;
+    color: #fff;
+    border-radius: 6px;
+    background-color: #aa9144;
+    padding: 10px 38px 10px 12px;
+    margin-right: 4px;
+    transition: background-color 1s ease, color 1s ease;
+    
+}
+
+.contactMatin .contact-section .contact i:hover {
+    background-color: #fff;
+    color: #aa9144;
+}
+.contactMatin .contact-section .about p{
+    font-size: 16px;
+    background-color: #fff;
+    color: #5d5c59;
+    line-height: 28px;
+    font-weight: 300;
+    text-align: justify;
+}
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .logo {
+        max-width: 180px;
+    }
+     .contactMatin .hero {
+        margin-top: 71px;
+    }
+    .contactMatin .appointmentSection h1{
+        font-size: 24px;
+    }
+    .contactMatin .appointmentSection p{
+        font-size: 14px;
+    }
+    /*contace section*/
+    .contactMatin .contact-section .contact i{
+        margin-right: 0px;
+    }
+ 
+}
+@media (max-width: 480px) {
+    .logo {
+        max-width: 150px;
+    }
+     .hero {
+        margin-top: 71px;
+    }
+    .contactMatin .hero_section{
+        margin-left: 40px;
+    }
+    .contactMatin .hero_section h1 {
+        font-size: 34px;
+        font-weight: 500;
+
+    }
+    .contactMatin .hero_section ol li{
+        font-size: 13px;
+    }
+    .contactMatin .appointmentSection h1{
+    font-size: 18px;
+    color: #fff;
+    margin-bottom: 0px;
+    }
+    .contactMatin .appointmentSection p{
+        font-size: 12px;
+    }
+    .contactMatin .appointmentSection .btn{
+        margin-left: 29px;
+    }
+    /*contact section*/
+    .contactMatin .contact-section{
+        margin-top: 10px !important;
+    }
+    .contactMatin .contact-section .contact i {
+        margin-right: 0px;
+        padding: 10px 35px 10px 10px;
+    }
+    .contactMatin .contact-section .about{
+        margin-left: 0px !important;
+        padding-left: 7px;
+        padding-right: 7px;
+    }
+
+
+}
